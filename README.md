@@ -48,45 +48,6 @@
 
 ![](http://p19.qhimg.com/t11a4d74fff1baf758532e4c023.jpg)
 
-# 💰 付费插件&功能&服务
-
-- 💰liKeYun微信赞赏码支付系统：
-https://ifdian.net/item/df9b9590a8ab11ef952152540025c377
-
-- 💰liKeYun付费进群插件：
-https://ifdian.net/item/ae376a2a44ff11ef9b1f52540025c377
-
-- 💰微信外链（抖音卡片）插件：
-https://ifdian.net/item/feeeef643d2b11ef9bf35254001e7c00
-
-- 💰域名检测任务插件：
-https://ifdian.net/item/6e6c8d08cb3211efb12052540025c377
-
-- 💰私域引流宝账号有效期及用户注册兑换码功能：
-https://ifdian.net/item/38402d64c20b11efb0515254001e7c00
-
-- 💰对话式落地页插件：
-https://ifdian.net/item/4ad1f5cc7a5511f09a0d52540025c377
-
-- 💰投诉举报单页插件：
-https://ifdian.net/item/2776b48c307211f0b63f52540025c377
-
-- **付费定制服务：**
-  - 付费定制插件；
-  - 付费基于引流宝新增功能或修改功能；
-  - 付费安装部署引流宝；
-  - 小红书私信跳转微信卡片；
-  - 抖音圆形二维码制作；
-  - 抖音短网址制作；
-  - 请联系作者微信：sansure2016，备用：cbzqx22（备注：定制）
-
-# 抖音圆码制作
-
-如需生成或者开通账号，可联系微信：likeyun_tk
-
-![image](https://p2.ssl.qhimg.com/t11b673bcd68d2dac9c190c19c2.png)
-
-
 # 🛠️ 技术栈
 
 <img src="https://p0.meituan.net/dpmerchantpic/7c65fbbb4614748eedb6243b2649fde191004.jpg" width="400" style="display:block;margin:10px auto;" />
